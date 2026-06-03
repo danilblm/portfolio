@@ -14,6 +14,20 @@
 
 ---
 
+## 📸 Screenshots
+
+### Home — interactive 3D skills keyboard
+
+![Home](docs/screenshots/hero.jpg)
+
+| Skills | Experience |
+| --- | --- |
+| ![Skills](docs/screenshots/skills.jpg) | ![Experience](docs/screenshots/experience.jpg) |
+| **Projects** | **Contact** |
+| ![Projects](docs/screenshots/projects.jpg) | ![Contact](docs/screenshots/contact.jpg) |
+
+---
+
 ## ✨ Features
 
 - **Interactive 3D keyboard** — a Spline keyboard where each keycap is a skill, revealing its title and description on hover/press.
